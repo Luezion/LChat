@@ -2,7 +2,7 @@
 
 [English](README.md) · [Español](README.es.md) · **Português**
 
-O chat da Twitch por cima dos seus jogos. Digite o nome de um canal (Twitch, YouTube ou Kick), clique em **Conectar** e o chat aparece por cima de tudo na tela, inclusive de jogos em tela cheia sem borda, como o Valorant. Os cliques do mouse passam direto para o jogo.
+O chat da Twitch por cima dos seus jogos. Digite o nome de um canal (Twitch, YouTube, Kick ou TikTok), clique em **Conectar** e o chat aparece por cima de tudo na tela, inclusive de jogos em tela cheia sem borda, como o Valorant. Os cliques do mouse passam direto para o jogo.
 
 Dá pra ler o chat sem tirar o olho do jogo e sem segundo monitor. App irmão do [LLyrics](https://github.com/Luezion/LLyrics).
 
@@ -19,7 +19,7 @@ Não precisa fazer login: o app só **lê** o chat.
 
 ## O que ele faz
 
-- **Twitch, YouTube e Kick** ao mesmo tempo, com o ícone da plataforma do lado de cada mensagem (dá para usar suas próprias imagens).
+- **Twitch, YouTube, Kick e TikTok** ao mesmo tempo, com o ícone da plataforma do lado de cada mensagem (dá para usar suas próprias imagens).
 - **5 layouts**: lista clássica, bolhas, rolagem lateral (estilo niconico), posição aleatória e destaque (só a última mensagem, grande).
 - **"Deixar o centro da tela livre"** pra jogo de tiro: nada passa por cima da mira.
 - **Emotes** da Twitch, 7TV, BetterTTV e FrankerFaceZ, inclusive os animados.
